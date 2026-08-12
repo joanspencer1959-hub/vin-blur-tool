@@ -29,5 +29,8 @@ env/
 .vscode/
 .idea/
 
+# Archived/legacy project directories
+vin_tool/
+
 # WorkBuddy runtime memory or caches that should not enter repo
 .workbuddy/memory/
