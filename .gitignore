@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.zip
+
+# Local app data / temp
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+
+# OCR / virtual env
+.venv/
+venv/
+env/
+
+# Temporary office files
+~$*
+
+# IDE / OS
+.vscode/
+.idea/
+
+# WorkBuddy runtime memory or caches that should not enter repo
+.workbuddy/memory/

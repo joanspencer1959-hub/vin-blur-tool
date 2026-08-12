@@ -1,0 +1,8 @@
+keyboard
+pyperclip
+Pillow
+pytesseract
+pystray
+requests
+opencv-python-headless
+numpy
